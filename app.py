@@ -1,5 +1,3 @@
-# app.py
-
 # Bước 1: Import thư viện
 import streamlit as st
 import yfinance as yf
